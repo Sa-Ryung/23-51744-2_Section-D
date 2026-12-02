@@ -30,4 +30,3 @@ function confirmBorrow() {
   localStorage.setItem("books", JSON.stringify(books));
   window.location.href = "receipt.html";
 }
-
