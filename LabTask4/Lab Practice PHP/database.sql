@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS lab_practice;
+USE lab_practice;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    address VARCHAR(255) NOT NULL,
+    nid_path VARCHAR(255) NOT NULL
+);
